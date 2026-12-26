@@ -39,6 +39,22 @@ const PROJECTS = [
     note: ""
   },
   {
+    id: "arm-assembly",
+    title: "Robotic Arm Assembly",
+    status: "Complete",
+    tools: "SolidWorks, assembly modeling, engineering drawings",
+    summary: "Course project to build a complete robotic arm in SolidWorks from a set of engineering drawings.",
+    points: [
+      "Interpreted engineering drawings to model 10 unique parts, including the base, arm links, motors, gears and gripper.",
+      "Assembled 16 components into the full arm, from the rotating base to the geared gripper.",
+      "Produced an assembly drawing with an exploded view, numbered callouts and a bill of materials."
+    ],
+    results: [["Unique parts", "10"], ["Total components", "16"], ["Motors", "3"]],
+    photos: [{ src: "arm-assembly.png", alt: "Exploded view drawing of the robotic arm assembly with numbered parts" }],
+    links: [],
+    note: ""
+  },
+  {
     id: "wheel-rim",
     title: "Automotive Wheel Rim",
     status: "Complete",
