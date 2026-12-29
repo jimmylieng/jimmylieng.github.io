@@ -95,7 +95,7 @@ const PROJECTS = [
   {
     id: "starlink-power",
     title: "Portable Starlink Power System",
-    status: "Prototype in progress",
+    status: "Testing in progress",
     tools: "Fusion 360, SolidWorks, 3D printing, DC wiring",
     summary: "Portable supply that runs a Starlink Mini from two Milwaukee M18 batteries inside a protective case.",
     points: [
